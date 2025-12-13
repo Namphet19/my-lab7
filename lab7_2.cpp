@@ -28,7 +28,7 @@ int main(){
     cout << name <<": ";
     getline(cin, final);
     cin >> final;
-    cout << "Fahsai: 555+ see you" << day << ". Bye Bye" << " \(" << " ^ ^)/";
+    cout << "Fahsai: 555+ see you" << day << ". Bye Bye" << " \ " <<"(  ^ ^)/";
 
     return 0;
 }
